@@ -1,0 +1,477 @@
+{
+  "projects": [
+    {
+      "title": "CETAŞ — ZAMANSIZ SEVİNCE",
+      "section": "brand",
+      "category": "İMAJ REKLAM FİLMİ",
+      "director": "ÇAĞLAR MALLI",
+      "vimeoUrl": "https://player.vimeo.com/video/1228902193",
+      "img": "https://i.vimeocdn.com/video/2203443308-9fb324fb6647665833516b720286c98a07d58eccecca2115976e19941e923710-d_640x360?region=us",
+      "note": "Cetaş — Zamansız Sevince (00:53)"
+    },
+    {
+      "title": "ARÇELİK — BİZDEN BİR TANE DAHA YOK",
+      "section": "brand",
+      "category": "EURO 2024 / İMAJ",
+      "director": "ÇAĞLAR MALLI",
+      "vimeoUrl": "https://player.vimeo.com/video/957865773",
+      "img": "https://i.vimeocdn.com/video/1993976379-bc0ade531d0e7e3aee30001dfdba06934a356e84b8abb1cbf0cdf70eab33db93-d_640x360?region=us",
+      "note": "Arçelik — Bizden Bir Tane Daha Yok (01:00)"
+    },
+    {
+      "title": "ARÇELİK MAXİFİT — YAPAY ZEKA",
+      "section": "brand",
+      "category": "REKLAM FİLMİ",
+      "director": "ENİS BARUH",
+      "vimeoUrl": "https://player.vimeo.com/video/1119894335",
+      "img": "https://i.vimeocdn.com/video/2060499239-33815c2be8bf838b4085a9f0fd31388826ba2c04433fa90725b1964ef1fa09c1-d_640x360?region=us",
+      "note": "Arçelik Maxifit — Yapay Zeka (00:38)"
+    },
+    {
+      "title": "ARÇELİK MAXİFİT — FİT",
+      "section": "brand",
+      "category": "REKLAM FİLMİ",
+      "director": "ENİS BARUH",
+      "vimeoUrl": "https://player.vimeo.com/video/1119893591",
+      "img": "https://i.vimeocdn.com/video/2060496290-8d2aeb003bcb28e9004bb0e145432eb1f65d437a9a3f8f9cc86dd698b373d43b-d_640x360?region=us",
+      "note": "Arçelik Maxifit — Fit (00:39)"
+    },
+    {
+      "title": "ARÇELİK — IMPERIUM TV",
+      "section": "brand",
+      "category": "REKLAM FİLMİ",
+      "director": "ÇAĞLAR MALLI",
+      "vimeoUrl": "https://player.vimeo.com/video/988399967",
+      "img": "https://i.vimeocdn.com/video/2005245710-b37ea83fb3082d66bc6ae2503be44b31ea9284bbe451d32099be346b1f80085d-d_640x360?region=us",
+      "note": "Arçelik — Imperium TV (00:45)"
+    },
+    {
+      "title": "MINI COUNTRYMAN — DIRECTOR’S CUT",
+      "section": "brand",
+      "category": "OTOMOTİV",
+      "director": "DAMLA YOLAÇ",
+      "vimeoUrl": "https://player.vimeo.com/video/539068673",
+      "img": "https://i.vimeocdn.com/video/1993080191-21ded4033c7a88a4d50b428334982f171673aa9661314ca9ff8ef3f9d65c731c-d_640x360?region=us",
+      "note": "Mini Countryman — Director's Cut (00:51)"
+    },
+    {
+      "title": "KÜTAHYA PORSELEN — 50. YIL",
+      "section": "brand",
+      "category": "TVC",
+      "director": "BURAK YILDIRIM",
+      "vimeoUrl": "https://player.vimeo.com/video/456475227",
+      "img": "https://i.vimeocdn.com/video/1993067695-4c88f8f3edfb22ae0f2227d08aacb8c97646bd66026735a72e771b2b956d1472-d_640x360?region=us",
+      "note": "Kütahya Porselen — İlham Dolu 50 Yıl TVC (00:52)"
+    },
+    {
+      "title": "NATIONAL GEOGRAPHIC & BOYNER",
+      "section": "doc",
+      "category": "BELGESEL / KAMPANYA",
+      "director": "DERHAN OKAY & IRMAK UNUTMAZBAŞ",
+      "vimeoUrl": "https://player.vimeo.com/video/776517300",
+      "img": "https://i.vimeocdn.com/video/1558174039-1bbe30af3e0da42b32fa78b72bcaccb711b16504f1b6e2309f9a495076206626-d_640x360?region=us",
+      "note": "National Geographic & Boyner — Bugün Var, Yarın Yok Olmasın! (07:40)"
+    },
+    {
+      "title": "OBJEKTİFİN ARDI — ATATÜRK",
+      "section": "doc",
+      "category": "BELGESEL / TEASER",
+      "director": "NURGÜL KOÇ",
+      "vimeoUrl": "https://player.vimeo.com/video/1066511230",
+      "img": "https://i.vimeocdn.com/video/1994244512-67baa6d31df7bd50bc5e028305525f97e163d544fbb6f2108f398089370da4a7-d_640x360?region=us",
+      "note": "Objektifin Ardı — Atatürk Teaser (TVC) Documentary (01:01)"
+    },
+    {
+      "title": "İSTANBULKART — İSTANBUL SENİ SEVİYOR",
+      "section": "brand",
+      "category": "İMAJ FİLMİ",
+      "director": "OĞUZ UYDU",
+      "vimeoUrl": "https://player.vimeo.com/video/579400748",
+      "img": "https://i.vimeocdn.com/video/2005243261-8f7934c7450edfc20e0e4ee23ca56f91b0c7fbe2dfa76cd4fb96d2c62166419b-d_640x360?region=us",
+      "note": "İstanbulkart — İstanbul Seni Seviyor (01:00)"
+    },
+    {
+      "title": "FRİNK — AYNI NOKTADAYIZ (VER. 1)",
+      "section": "digital",
+      "category": "DİJİTAL KAMPANYA",
+      "director": "ENİS BARUH",
+      "vimeoUrl": "https://player.vimeo.com/video/954725738",
+      "img": "https://i.vimeocdn.com/video/1993061831-abba65fed95df3fe8336a98031ad572eb1e04277e0d1ad2e179bf1f89ba76289-d_640x360?region=us",
+      "note": "Frink — Aynı Noktadayız (01:01)"
+    },
+    {
+      "title": "FRİNK — AYNI NOKTADAYIZ (VER. 2)",
+      "section": "digital",
+      "category": "DİJİTAL KAMPANYA",
+      "director": "ENİS BARUH",
+      "vimeoUrl": "https://player.vimeo.com/video/948631865",
+      "img": "https://i.vimeocdn.com/video/1993977089-253d67a5c7014ac4bef60ec0d9c12aa409437dde20ce5e961710a7ef8cd4e68a-d_640x360?region=us",
+      "note": "Frink — Aynı Noktadayız (01:04)"
+    },
+    {
+      "title": "DS AUTOMOBILES — DS 7",
+      "section": "brand",
+      "category": "OTOMOTİV",
+      "director": "DERHAN OKAY & IRMAK UNUTMAZBAŞ",
+      "vimeoUrl": "https://player.vimeo.com/video/822941338",
+      "img": "https://i.vimeocdn.com/video/1993075579-d614d12ff87bc131cea264ebd00fc9c373fb0392d88d487f33c5542328714836-d_640x360?region=us",
+      "note": "DS Automobiles — DS 7: Özenle Tasarlanmış Zarafet (01:13)"
+    },
+    {
+      "title": "ALBARAKA — BES TEMİNATLI FİNANSMAN",
+      "section": "brand",
+      "category": "REKLAM FİLMİ",
+      "director": "BARIŞ MURATHANOĞLU",
+      "vimeoUrl": "https://player.vimeo.com/video/1066685819",
+      "img": "https://i.vimeocdn.com/video/1994452864-03d59258605e04838eaa7ff5839b810c20d214f259189c4bb99bcff06617c58f-d_640x360?region=us",
+      "note": "Albaraka — BES Teminatlı Finansman Filmi (00:33)"
+    },
+    {
+      "title": "İSTANBULKART ÖDEME NOKTASI — EVE SİPARİŞ",
+      "section": "brand",
+      "category": "REKLAM FİLMİ",
+      "director": "OĞUZ UYDU",
+      "vimeoUrl": "https://player.vimeo.com/video/909016994",
+      "img": "https://i.vimeocdn.com/video/1792307620-f3855ce7dde5dc7cb078c46ac3dcaaca4647111b21abce5c525110eb31e19431-d_640x360?region=us",
+      "note": "İstanbulkart Ödeme Noktası — Eve Sipariş (00:31)"
+    },
+    {
+      "title": "İSTANBULKART ÖDEME NOKTASI — OTOBÜS",
+      "section": "brand",
+      "category": "REKLAM FİLMİ",
+      "director": "OĞUZ UYDU",
+      "vimeoUrl": "https://player.vimeo.com/video/656565810",
+      "img": "https://i.vimeocdn.com/video/1325502487-e159a91fc958dfd2206a0819b9526cee7f43d224d601c799ceb428f9e2d4fd9b-d_640x360?region=us",
+      "note": "İstanbulkart Ödeme Noktası — Otobüs (00:42)"
+    },
+    {
+      "title": "İSTANBULKART ÖDEME NOKTASI — CAFE",
+      "section": "brand",
+      "category": "REKLAM FİLMİ",
+      "director": "OĞUZ UYDU",
+      "vimeoUrl": "https://player.vimeo.com/video/613465604",
+      "img": "https://i.vimeocdn.com/video/1252124856-e6684f15488e0f5824ae4868ccec8f4f46459a558941d1aefe49e28fff068922-d_640x360?region=us",
+      "note": "İstanbulkart Ödeme Noktası — Cafe (00:28)"
+    },
+    {
+      "title": "İSTANBULKART ÖDEME NOKTASI — MARKET",
+      "section": "brand",
+      "category": "REKLAM FİLMİ",
+      "director": "OĞUZ UYDU",
+      "vimeoUrl": "https://player.vimeo.com/video/612640374",
+      "img": "https://i.vimeocdn.com/video/1250122395-f026cad40e35d4a36a7900b3b948211ebe65eea7eac774b873dce4e5a76c7998-d_640x360?region=us",
+      "note": "İstanbulkart Ödeme Noktası — Market (00:33)"
+    },
+    {
+      "title": "AVİS FİLO — BİRBİRİMİZİ İYİ TANIRIZ",
+      "section": "brand",
+      "category": "REKLAM FİLMİ",
+      "director": "SELİM DEMİRDELEN",
+      "vimeoUrl": "https://player.vimeo.com/video/719781011",
+      "img": "https://i.vimeocdn.com/video/1994634223-ea0a03b4312771fdc8ecc43b69fd6a052ea81703f107b0062da583c77f17903e-d_640x360?region=us",
+      "note": "Avis Filo — Birbirimizi İyi Tanırız (00:56)"
+    },
+    {
+      "title": "OTOKOÇ 2. EL — TATSIZLIKLARI SİLİN",
+      "section": "brand",
+      "category": "REKLAM FİLMİ",
+      "director": "DERHAN OKAY & IRMAK UNUTMAZBAŞ",
+      "vimeoUrl": "https://player.vimeo.com/video/719775072",
+      "img": "https://i.vimeocdn.com/video/2005244508-bf7269072ba23a1ed5d7c7967527e63d68b0966129fc0fd6de5a7cf680676c16-d_640x360?region=us",
+      "note": "Otokoç 2. El — Tatsızlıkları Silin (00:43)"
+    },
+    {
+      "title": "OTOKOÇ 2. EL — MERHABA GÜVEN",
+      "section": "brand",
+      "category": "REKLAM FİLMİ",
+      "director": "DERHAN OKAY & IRMAK UNUTMAZBAŞ",
+      "vimeoUrl": "https://player.vimeo.com/video/702755260",
+      "img": "https://i.vimeocdn.com/video/1419845732-21b26710d219deac894f639725749a7234d5548a220edef958d5bd92ef4c31f0-d_640x360?region=us",
+      "note": "Otokoç 2. El — Merhaba Güven (00:52)"
+    },
+    {
+      "title": "OTOKOÇ 2. EL — GÜVEN",
+      "section": "brand",
+      "category": "REKLAM FİLMİ",
+      "director": "BARIŞ MURATHANOĞLU",
+      "vimeoUrl": "https://player.vimeo.com/video/683716974",
+      "img": "https://i.vimeocdn.com/video/2005247628-25cd30f644ad5f4fa690624330542f8ddb30f8b2fab0bec28302fe7e92560248-d_640x360?region=us",
+      "note": "Otokoç 2. El — Güven (00:38)"
+    },
+    {
+      "title": "OTOKOÇ 2. EL — NAKİT ALIM / BEYAZ YAKALI",
+      "section": "brand",
+      "hideFromMain": true,
+      "category": "KAMPANYA",
+      "director": "DERHAN OKAY & IRMAK UNUTMAZBAŞ",
+      "vimeoUrl": "https://player.vimeo.com/video/536871364",
+      "img": "https://i.vimeocdn.com/video/1111396260-8b96ad2bfa94266ddbad87a28fe3ca907afd68c62d61b4f3926f8cbebf5a2e65-d_640x360?region=us",
+      "note": "Otokoç 2.El - Nakit Alım Filmleri / Beyaz Yakalı (00:15)"
+    },
+    {
+      "title": "OTOKOÇ 2. EL — NAKİT ALIM / SENETÇİ",
+      "section": "brand",
+      "hideFromMain": true,
+      "category": "KAMPANYA",
+      "director": "DERHAN OKAY & IRMAK UNUTMAZBAŞ",
+      "vimeoUrl": "https://player.vimeo.com/video/536805936",
+      "img": "https://i.vimeocdn.com/video/1111391969-5e96ec9387b9fdc19b833c9007041f35e4b4727a40130041eb6b74bacff92bf8-d_640x360?region=us",
+      "note": "Otokoç 2.El - Nakit Alım Filmleri / Senetçi (00:15)"
+    },
+    {
+      "title": "OTOKOÇ 2. EL — NAKİT ALIM / TAKINTILI",
+      "section": "brand",
+      "hideFromMain": true,
+      "category": "KAMPANYA",
+      "director": "DERHAN OKAY & IRMAK UNUTMAZBAŞ",
+      "vimeoUrl": "https://player.vimeo.com/video/536803552",
+      "img": "https://i.vimeocdn.com/video/1111272665-27ab1f2d76969a84703c327b01d80df076f4c7a7f8b6ab234655ce1a2f93a0a8-d_640x360?region=us",
+      "note": "Otokoç 2.El - Nakit Alım Filmleri / Takıntılı (00:15)"
+    },
+    {
+      "title": "OTOKOÇ 2. EL — NAKİT ALIM / TEKİNSİZ",
+      "section": "brand",
+      "category": "KAMPANYA",
+      "director": "DERHAN OKAY & IRMAK UNUTMAZBAŞ",
+      "vimeoUrl": "https://player.vimeo.com/video/536798378",
+      "img": "https://i.vimeocdn.com/video/1994634692-175197ad0d130e72c060b76ec17cab2bb6dc666a7c14042cf6b8037e05ebe8ad-d_640x360?region=us",
+      "note": "Otokoç 2.El - Nakit Alım Filmleri / Tekinsiz (00:15)"
+    },
+    {
+      "title": "HASBRO / NERF — OYUN BİZDEN SORULUR",
+      "section": "brand",
+      "category": "TVC",
+      "director": "DERHAN OKAY & IRMAK UNUTMAZBAŞ",
+      "vimeoUrl": "https://player.vimeo.com/video/473056698",
+      "img": "https://i.vimeocdn.com/video/1002389387-422253e65be2533de522c87ca92c0f4220edb81984d22a2390688ce028ca4bf8-d_640x360?region=us",
+      "note": "Hasbro / Nerf — Oyun Bizden Sorulur TVC (00:30)"
+    },
+    {
+      "title": "NESCAFÉ XPRESS — BUNU SEN İSTEDİN",
+      "section": "brand",
+      "category": "TVC",
+      "director": "POLAT KORKMAZEL",
+      "vimeoUrl": "https://player.vimeo.com/video/442404987",
+      "img": "https://i.vimeocdn.com/video/932386688-9b354e90b88a8eb00f311cfc6c144255b4f5981822817102065cbd8ca6900cad-d_640x360?region=us",
+      "note": "Nescafé Xpress — Bunu Sen İstedin TVC (00:12)"
+    },
+    {
+      "title": "MINI COUNTRYMAN — İÇ TASARIM",
+      "section": "brand",
+      "hideFromMain": true,
+      "category": "OTOMOTİV",
+      "director": "DAMLA YOLAÇ",
+      "vimeoUrl": "https://player.vimeo.com/video/539067281",
+      "img": "https://i.vimeocdn.com/video/1116098094-cbe91fb4f92a71b90a4ce75d862411fc05b929a9c4999f6670d28789454f5464-d_640x360?region=us",
+      "note": "Mini Countryman — Yenilikten İlham Al / İç Tasarım (00:57)"
+    },
+    {
+      "title": "MINI COUNTRYMAN — YENİLİKTEN İLHAM AL",
+      "section": "brand",
+      "hideFromMain": true,
+      "category": "OTOMOTİV / BURCU ÖZBERK",
+      "director": "DAMLA YOLAÇ",
+      "vimeoUrl": "https://player.vimeo.com/video/523774575",
+      "img": "https://i.vimeocdn.com/video/1084922434-532af7b696906819b1e2619c5e2cbcfbd94688fe9043fbf1d094bb050ff5d961-d_640x360?region=us",
+      "note": "Mini Countryman — Burcu Özberk (00:59)"
+    },
+    {
+      "title": "NERF ELİTE 2.0 TVC",
+      "section": "brand",
+      "hideFromMain": true,
+      "category": "TVC",
+      "director": "DERHAN OKAY & IRMAK UNUTMAZBAŞ",
+      "vimeoUrl": "https://player.vimeo.com/video/483738075",
+      "img": "https://i.vimeocdn.com/video/1002389387-422253e65be2533de522c87ca92c0f4220edb81984d22a2390688ce028ca4bf8-d_640x360?region=us",
+      "note": "Nerf Elite 2.0 TVC (00:20)"
+    },
+    {
+      "title": "NOISE FILM — SHOWREEL",
+      "section": "brand",
+      "hideFromMain": true,
+      "category": "SHOWREEL",
+      "director": "NOISE FILM COLLECTIVE",
+      "vimeoUrl": "https://player.vimeo.com/video/432283687",
+      "img": "https://i.vimeocdn.com/video/914014379-0f079672e1448f9ecf66e5f39cc4967901b01cbbdac6d863b36c1c87f0b2bddc-d_640x360?region=us",
+      "note": "Noise Film (00:22)"
+    },
+    {
+      "title": "MİLLİ PİYANGO — YILBAŞI FİLMİ",
+      "section": "stopmotion",
+      "category": "STOP MOTION",
+      "director": "BARIŞ MURATHANOĞLU",
+      "vimeoUrl": "https://player.vimeo.com/video/1044383613",
+      "img": "https://i.vimeocdn.com/video/1967772137-c85404893b29f82a5e6d66a7574df4fd5d1038bfb8479b851855284fbba280db-d_640x360?region=us",
+      "note": "Milli Piyango — Yılbaşı Filmi Stop Motion (00:20)"
+    },
+    {
+      "title": "DISNEY — OKULA DÖNÜŞ",
+      "section": "stopmotion",
+      "category": "STOP MOTION",
+      "director": "BARIŞ MURATHANOĞLU",
+      "vimeoUrl": "https://player.vimeo.com/video/863901414",
+      "img": "https://i.vimeocdn.com/video/1723253353-259e2fe4e54086d0b56150e74e4135da2a1ac9b8b425020ecffba88f2e219b43-d_640x360?region=us",
+      "note": "Disney — Okula Dönüş (00:29)"
+    },
+    {
+      "title": "ACTİVEX SMART PROTECT — İYİ BAKTERİLERİ KORUR",
+      "section": "tabletop",
+      "category": "TABLE TOP",
+      "director": "ÇAĞRI ARK",
+      "vimeoUrl": "https://player.vimeo.com/video/909010260",
+      "img": "https://i.vimeocdn.com/video/1792298350-afe37fd33cefccf8a031b9a57ad055a0becb959eae19a15ce7344166ab0533c5-d_640x360?region=us",
+      "note": "Activex Smart Protect — İyi Bakterileri Korur (00:15)"
+    },
+    {
+      "title": "LİLY & ROSE — DISCOVER THE WORLD",
+      "section": "tabletop",
+      "category": "TABLE TOP",
+      "director": "BARIŞ MURATHANOĞLU",
+      "vimeoUrl": "https://player.vimeo.com/video/782445716",
+      "img": "https://i.vimeocdn.com/video/1994256594-f8694bc8b42b63f75cfacb16c10fa2d7667ef8302728d7606fca101a7269d5de-d_640x360?region=us",
+      "note": "Lily & Rose — Discover The World of Lily & Rose (01:08)"
+    },
+    {
+      "title": "NAT GEO TÜRKİYE & DS — DİLEK YURDAKUL",
+      "section": "doc",
+      "category": "BELGESEL / KAMPANYA",
+      "director": "DERHAN OKAY & IRMAK UNUTMAZBAŞ",
+      "vimeoUrl": "https://player.vimeo.com/video/863895021",
+      "img": "https://i.vimeocdn.com/video/1723244161-0baea91964592240e93d0a4a109fd6bcad9922c3e7e28b218eb85c00d6837da8-d_640x360?region=us",
+      "note": "National Geographic Türkiye & DS Automobiles — F. Dilek Yurdakul (03:07)"
+    },
+    {
+      "title": "24KITCHEN — PRATİK PİŞİRME TEKNİKLERİ",
+      "section": "doc",
+      "hideFromMain": true,
+      "category": "DİJİTAL / İÇERİK",
+      "director": "DERHAN OKAY & IRMAK UNUTMAZBAŞ",
+      "vimeoUrl": "https://player.vimeo.com/video/909024067",
+      "img": "https://i.vimeocdn.com/video/1792317906-b4d0a3da1a44e261be01021be6f647f4fd79b9301ae558f267ee98e6051c34f3-d_640x360?region=us",
+      "note": "24 Kitchen — Pratik Pişirme Teknikleri (00:44)"
+    },
+    {
+      "title": "24KITCHEN — GLUTENSİZ BROWNİE",
+      "section": "doc",
+      "hideFromMain": true,
+      "category": "DİJİTAL / İÇERİK",
+      "director": "DERHAN OKAY & IRMAK UNUTMAZBAŞ",
+      "vimeoUrl": "https://player.vimeo.com/video/909023406",
+      "img": "https://i.vimeocdn.com/video/1792317264-46033b9563e19390f15bd87df497ab6724e893872b4f9f0efe7645f3cf5be685-d_640x360?region=us",
+      "note": "24Kitchen — Glutensiz Brownie (00:50)"
+    },
+    {
+      "title": "VALORANT VCT — KARŞILAŞMA (DIR. CUT)",
+      "section": "digital",
+      "category": "OYUN / DIRECTOR'S CUT",
+      "director": "BARIŞ MURATHANOĞLU",
+      "vimeoUrl": "https://player.vimeo.com/video/1060382777",
+      "img": "https://i.vimeocdn.com/video/1986916473-96f3746c11fcb633e135eebd0c930714813fee16d00e2a7ff4d083a59b5a26a4-d_640x360?region=us",
+      "note": "Valorant VCT — Karşılaşma Dir. Cut (Unreleased Version) (01:07)"
+    },
+    {
+      "title": "VALORANT VCT — ALT+TAB",
+      "section": "digital",
+      "category": "OYUN / DİJİTAL",
+      "director": "BARIŞ MURATHANOĞLU",
+      "vimeoUrl": "https://player.vimeo.com/video/1060382157",
+      "img": "https://i.vimeocdn.com/video/1986917129-c987635758d8c80c81ebe51a50fd259965b8b59205a4fc6ffe5f162978cc2f02-d_640x360?region=us",
+      "note": "Valorant VCT — ALT+TAB (00:52)"
+    },
+    {
+      "title": "VALORANT VCT — PICK 'EM ALL",
+      "section": "digital",
+      "category": "OYUN / DİJİTAL",
+      "director": "BARIŞ MURATHANOĞLU",
+      "vimeoUrl": "https://player.vimeo.com/video/1060380951",
+      "img": "https://i.vimeocdn.com/video/2005248209-ea999dd953b1e45c29739a80eef38dcde6f6d171155451e7afb4e0fa095c46e0-d_640x360?region=us",
+      "note": "Valorant VCT — Pick 'em all (00:43)"
+    }
+  ],
+  "directors": [
+    {
+      "name": "ÇAĞLAR MALLI",
+      "role": "VIMEO REEL ↗",
+      "url": "https://vimeo.com/caglarmalli"
+    },
+    {
+      "name": "ENİS BARUH",
+      "role": "VIMEO REEL ↗",
+      "url": "https://vimeo.com/enisbaruh"
+    },
+    {
+      "name": "BURAK YILDIRIM",
+      "role": "VIMEO REEL ↗",
+      "url": "https://vimeo.com/directorby"
+    },
+    {
+      "name": "ALİ ATA AKEL",
+      "role": "PORTFOLYO ↗",
+      "url": "https://www.aliataakel.com"
+    },
+    {
+      "name": "POLAT KORKMAZEL",
+      "role": "VIMEO REEL ↗",
+      "url": "https://vimeo.com/polatko"
+    },
+    {
+      "name": "ÇAĞRI ARK",
+      "role": "VIMEO REEL ↗",
+      "url": "https://vimeo.com/cagriark"
+    },
+    {
+      "name": "BARIŞ MURATHANOĞLU",
+      "role": "VIMEO REEL ↗",
+      "url": "https://vimeo.com/barismurathanoglu"
+    },
+    {
+      "name": "SELİM DEMİRDELEN",
+      "role": "VIMEO REEL ↗",
+      "url": "https://vimeo.com/selimdemirdelen"
+    },
+    {
+      "name": "OĞUZ UYDU",
+      "role": "VIMEO REEL ↗",
+      "url": "https://vimeo.com/oguzuydu"
+    },
+    {
+      "name": "ADA GÖNDEN",
+      "role": "INSTAGRAM ↗",
+      "url": "https://www.instagram.com/adafalitiko/"
+    },
+    {
+      "name": "FUZULE TEZCAN",
+      "role": "VIMEO REEL ↗",
+      "url": "https://vimeo.com/fuzuletezcan"
+    },
+    {
+      "name": "CAN GÜNERTENGİL",
+      "role": "VIMEO REEL ↗",
+      "url": "https://vimeo.com/cangunertengil"
+    },
+    {
+      "name": "DAMLA YOLAÇ",
+      "role": "REEL ↗",
+      "url": "https://www.noisefilm.net/damla-yolac"
+    }
+  ],
+  "texts": {
+    "tr": {
+      "about_lead": "2020 yılında İstanbul’da kurulan Noise Film; reklam, film, yürütücü yapımcılık, sanat, yapay zeka ve hibrit projelere odaklanan, fark yaratan bağımsız bir yapım şirketidir.",
+      "about_text": "İmaj reklam filmleri, co-prodüksiyon, belgesel & içerik filmleri, stop motion & table top, dijital mecra işleri ile yapay zeka ve hibrit prodüksiyon projelerinde markaların hikayelerini en etkileyici biçimde beyaz cama ve dijital ekranlara taşır."
+    },
+    "en": {
+      "about_lead": "Founded in Istanbul in 2020, Noise Film is an independent production company focusing on commercials, films, line production, art, AI, and hybrid projects—making a difference in the industry.",
+      "about_text": "Across brand films, co-productions, documentaries &amp; branded content, stop motion &amp; table top, digital films, and AI &amp; hybrid production projects, we bring brand stories to broadcast and digital screens with craft and impact."
+    }
+  },
+  "contact": {
+    "address": "Halaskargazi Mah. Halaskargazi Cad. No:38-66 E /215 Şişli / İstanbul",
+    "phone": "+90 212 939 93 75",
+    "emailGeneral": "all@noisefilm.net",
+    "emailExec": "ceyhun@noisefilm.net",
+    "vimeoUrl": "https://vimeo.com/noisefilmistanbul",
+    "instagramUrl": "https://instagram.com/noise.film",
+    "xUrl": "https://twitter.com/film_noise"
+  }
+}

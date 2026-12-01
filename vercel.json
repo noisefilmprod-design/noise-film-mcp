@@ -1,0 +1,9 @@
+{
+  "version": 2,
+  "rewrites": [
+    { "source": "/mcp", "destination": "/api/mcp" },
+    { "source": "/.well-known/mcp.json", "destination": "/api/mcp?route=well-known" },
+    { "source": "/llms.txt", "destination": "/api/mcp?route=llms" },
+    { "source": "/", "destination": "/api/mcp?route=root" }
+  ]
+}
