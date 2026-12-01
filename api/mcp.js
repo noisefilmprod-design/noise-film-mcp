@@ -276,6 +276,23 @@ export default async function handler(req, res) {
     return res.status(200).send(buildLlmsTxt(data));
   }
 
+  if (route === 'bing-verify' || req.url?.startsWith('/BingSiteAuth.xml')) {
+    res.setHeader('Content-Type', 'application/xml; charset=utf-8');
+    return res
+      .status(200)
+      .send('<?xml version="1.0"?>\n<users>\n\t<user>901F3224EE595698A4F615ECF87F0CEA</user>\n</users>\n');
+  }
+
+  if (route === 'google-verify' || req.url?.startsWith('/google9531a44f17ee73b9.html')) {
+    res.setHeader('Content-Type', 'text/html; charset=utf-8');
+    return res.status(200).send('google-site-verification: google9531a44f17ee73b9.html');
+  }
+
+  if (route === 'robots' || req.url?.startsWith('/robots.txt')) {
+    res.setHeader('Content-Type', 'text/plain; charset=utf-8');
+    return res.status(200).send('User-agent: *\nAllow: /\n');
+  }
+
   if (req.method === 'GET' || route === 'root') {
     return res.status(200).json({
       name: 'noise-film-mcp',

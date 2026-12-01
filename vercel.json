@@ -4,6 +4,9 @@
     { "source": "/mcp", "destination": "/api/mcp" },
     { "source": "/.well-known/mcp.json", "destination": "/api/mcp?route=well-known" },
     { "source": "/llms.txt", "destination": "/api/mcp?route=llms" },
+    { "source": "/BingSiteAuth.xml", "destination": "/api/mcp?route=bing-verify" },
+    { "source": "/google9531a44f17ee73b9.html", "destination": "/api/mcp?route=google-verify" },
+    { "source": "/robots.txt", "destination": "/api/mcp?route=robots" },
     { "source": "/", "destination": "/api/mcp?route=root" }
   ]
 }
