@@ -1,0 +1,19 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.noisefilmprod-design/noise-film-mcp",
+  "title": "Noise Film",
+  "description": "Official Remote MCP server for Noise Film (Istanbul) — commercial, AI/hybrid & line production.",
+  "version": "1.3.0",
+  "websiteUrl": "https://www.noisefilm.net",
+  "repository": {
+    "url": "https://github.com/noisefilmprod-design/noise-film-mcp",
+    "source": "github",
+    "id": "1479698092"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.noisefilm.net/mcp"
+    }
+  ]
+}
